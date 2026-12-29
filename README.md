@@ -1,126 +1,144 @@
-<!-- LUCIENVOID // PERSONAL TRANSMISSION -->
+<!-- LUCIENVOID / PROFILE SYSTEM : LV-001 -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:050510,25:190b3d,55:5b21b6,80:db2777,100:06b6d4&height=280&section=header&text=LUCIENVOID&fontSize=76&fontColor=ffffff&stroke=ffffff&strokeWidth=1&animation=twinkling&desc=NOT%20BUILT%20TO%20BLEND%20IN.&descSize=17&descAlignY=72&fontAlignY=43" width="100%" alt="LucienVoid neon cyberpunk banner"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=19&duration=2200&pause=650&color=00F5FF&center=true&vCenter=true&width=760&height=45&lines=HELLO%2C+WORLD.+I'M+LUCIEN.;CSE+%2F+AI%2FML+%2F+SOFTWARE+ENGINEERING;I+TURN+OBSESSIONS+INTO+RUNNABLE+CODE.;SYSTEMS+ONLINE.+IMAGINATION+UNRESTRICTED." alt="Animated Lucien introduction"/>
+<img src="./media/hero.svg" width="100%" alt="Lucien Void, software, AI and systems. A restrained obsidian and violet technical identity." />
 
 <br/>
 
-<img src="https://img.shields.io/badge/IDENTITY-LUCIENVOID-0b0618?style=for-the-badge&labelColor=0b0618&color=7c3aed"/>
-<img src="https://img.shields.io/badge/CLASS-BUILDER-0b0618?style=for-the-badge&labelColor=0b0618&color=ec4899"/>
-<img src="https://img.shields.io/badge/LOCATION-EARTH%20%2F%20INTERNET-0b0618?style=for-the-badge&labelColor=0b0618&color=06b6d4"/>
+### ENGINEERING BEYOND THE INTERFACE.
+
+<sub>Computer Science · AI / ML · Software Engineering · Independent Experiments</sub>
 
 <br/><br/>
 
-<a href="https://github.com/lucienvoid?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_PROJECTS-111827?style=for-the-badge&logo=github&logoColor=00f5ff&labelColor=111827&color=7c3aed"/></a>
-<a href="https://github.com/lucienvoid?tab=followers"><img src="https://img.shields.io/github/followers/lucienvoid?style=for-the-badge&logo=github&label=JOIN_THE_SIGNAL&labelColor=111827&color=ec4899"/></a>
-<img src="https://komarev.com/ghpvc/?username=lucienvoid&style=for-the-badge&color=06b6d4&label=YOU+FOUND+ME"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-# WELCOME TO THE VOID
-
-### I DON'T JUST WRITE CODE. I BUILD WORLDS THAT RUN.
-
-*Computer Science student. AI/ML explorer. Full-stack builder. Professional overthinker of ambitious ideas.*
+<a href="https://github.com/lucienvoid?tab=repositories">REPOSITORIES</a>
+&nbsp; / &nbsp;
+<a href="https://github.com/lucienvoid?tab=projects">PROJECTS</a>
+&nbsp; / &nbsp;
+<a href="https://github.com/lucienvoid">GITHUB</a>
 
 </div>
 
 ---
 
-<img align="right" width="155" src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" alt="Retro computer animation"/>
+## PROFILE / 00
 
-## 01 // WHO AM I?
+I'm **Lucien**, a Computer Science student specialising in AI and Machine Learning.
 
-- 🎓 CSE student specialising in **AI & Machine Learning**
-- 🧠 Interested in intelligent systems, automation and developer tools
-- ⚙️ Comfortable moving between frontend, backend and the systems underneath
-- 🧪 I prototype, break things, investigate, rebuild
-- 🎸 Metal in the headphones. Cyberpunk in the imagination.
+I like working where software engineering meets intelligent systems: building applications, automating tedious workflows, experimenting with algorithms, and figuring out what happens underneath the interface. My work moves between frontend, backend, Python, systems and applied AI.
 
-<br clear="right"/>
+I am more interested in understanding how a system behaves than decorating a demo until it looks convincing. Build it, test its assumptions, find the weak points, then make it better.
 
-> **CURRENT DIRECTIVE:** Build things worth opening the source code for.
+> **Working principle:** Build. Break. Refine.
 
----
+<img src="./media/divider.svg" width="100%" alt="Section divider" />
 
-## 02 // PROJECTS FROM THE VOID
+## SELECTED WORK / 01
 
-<div align="center">
+A few systems and experiments from the workbench. Each project has its own purpose, constraints and rabbit holes.
 
-<a href="https://github.com/lucienvoid/hyrly"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lucienvoid&repo=hyrly&theme=midnight-purple&hide_border=true&bg_color=080812&title_color=00f5ff&icon_color=ec4899" alt="Hyrly repository card"/></a>
-<a href="https://github.com/lucienvoid/ai-hr-agent"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lucienvoid&repo=ai-hr-agent&theme=midnight-purple&hide_border=true&bg_color=080812&title_color=00f5ff&icon_color=ec4899" alt="AI HR Agent repository card"/></a>
-<a href="https://github.com/lucienvoid/proofchain"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lucienvoid&repo=proofchain&theme=midnight-purple&hide_border=true&bg_color=080812&title_color=00f5ff&icon_color=ec4899" alt="ProofChain repository card"/></a>
-<a href="https://github.com/lucienvoid/Strategic-Pathfinder"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lucienvoid&repo=Strategic-Pathfinder&theme=midnight-purple&hide_border=true&bg_color=080812&title_color=00f5ff&icon_color=ec4899" alt="Strategic Pathfinder repository card"/></a>
+<table width="100%" cellpadding="14" cellspacing="0">
+<tr>
+<td width="50%" valign="top">
 
-</div>
+<a href="https://github.com/lucienvoid/hyrly">
+<img src="./media/hyrly.svg" width="100%" alt="Hyrly project artwork" />
+</a>
 
-| PROJECT | TRANSMISSION |
+### [HYRLY](https://github.com/lucienvoid/hyrly)
+
+**AI-assisted HR workflows**
+
+An HR automation product focused on turning repetitive hiring and people-operations work into structured workflows. The larger idea is not another chatbot bolted onto a dashboard: it is software that can take meaningful work off a human operator's plate.
+
+<sub>PRODUCT ENGINEERING · AI AUTOMATION · WORKFLOW DESIGN</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/lucienvoid/ai-hr-agent">
+<img src="./media/ai-hr-agent.svg" width="100%" alt="AI HR Agent project artwork" />
+</a>
+
+### [AI HR AGENT](https://github.com/lucienvoid/ai-hr-agent)
+
+**A deterministic-first HR assistant**
+
+A multi-tool HR prototype covering resume screening, role-aware interview generation, candidate-answer evaluation and policy-grounded HR Q&A. Deterministic logic handles decisions where possible; language models explain, retrieve and structure information where they add value.
+
+<sub>PYTHON · STREAMLIT · CHROMA · LLMs</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/lucienvoid/proofchain">
+<img src="./media/proofchain.svg" width="100%" alt="ProofChain project artwork" />
+</a>
+
+### [PROOFCHAIN / BTEMS](https://github.com/lucienvoid/proofchain)
+
+**Evidence integrity and chain of custody**
+
+A digital evidence-management prototype that hashes and encrypts uploaded files, stores evidence locally, and anchors SHA-256 fingerprints to an Ethereum-based blockchain. Verification checks whether a file still matches its recorded fingerprint.
+
+<sub>PYTHON · FASTAPI · STREAMLIT · SOLIDITY · WEB3</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/lucienvoid/Strategic-Pathfinder">
+<img src="./media/strategic-pathfinder.svg" width="100%" alt="Strategic Pathfinder project artwork" />
+</a>
+
+### [STRATEGIC PATHFINDER](https://github.com/lucienvoid/Strategic-Pathfinder)
+
+**A visual study of pathfinding**
+
+A maze-solving system with a C algorithm backend and Python visualisation layer. It explores Breadth-First Search and A*, with animated traversal, random maze generation, distance heatmaps and side-by-side algorithm comparison.
+
+<sub>C · PYTHON · BFS · A* · STREAMLIT</sub>
+
+</td>
+</tr>
+</table>
+
+<img src="./media/divider.svg" width="100%" alt="Section divider" />
+
+## THE WORKBENCH / 02
+
+| DOMAIN | TOOLS & TECHNOLOGIES |
 |:--|:--|
-| **HYRLY** | AI-powered HR workflow product. |
-| **AI HR AGENT** | Hiring workflows and HR automation. |
-| **PROOFCHAIN** | Evidence verification with blockchain-backed records. |
-| **STRATEGIC PATHFINDER** | A strategy-focused software project. |
+| **Languages** | Python · C · C++ · Java · JavaScript · TypeScript · Solidity |
+| **Web** | HTML · CSS · React · Next.js · Node.js · FastAPI · Tailwind |
+| **AI / ML** | Machine Learning · LLM applications · embeddings · vector search · computer vision fundamentals |
+| **Systems & tools** | Linux · Git · Docker · VS Code · Figma · Postman |
+
+*Tools are instruments, not personality traits. The interesting part is what gets built with them.*
 
 ---
 
-## 03 // THE LOADOUT
+## OUTSIDE THE MACHINE / 03
+
+The rest of the signal:
+
+- **Music:** metal and alternative. Linkin Park, Avenged Sevenfold, Slipknot, Rammstein, MCR, Black Sabbath and whatever else earns a place in the rotation.
+- **Writing:** dystopian and cyberpunk fiction, usually with a little existential static in the background.
+- **Games:** old-school campaigns, racing games and the occasional competitive rabbit hole.
+- **Curiosity:** systems, interfaces, strange ideas and the mechanics behind things most people take for granted.
 
 <div align="center">
 
-### LANGUAGES
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts,solidity&theme=dark&perline=7" alt="Programming language icons"/>
+<img src="./media/divider.svg" width="100%" alt="Section divider" />
 
-### FRONTEND / BACKEND
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,fastapi,tailwind&theme=dark&perline=7" alt="Web development icons"/>
+### LUCIENVOID / END OF FILE
 
-### TOOLS / ENVIRONMENT
-<img src="https://skillicons.dev/icons?i=git,github,linux,docker,vscode,figma,postman&theme=dark&perline=7" alt="Developer tool icons"/>
-
-</div>
-
----
-
-## 04 // LIVE TELEMETRY
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=lucienvoid&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=080812&title_color=00f5ff&text_color=e9d5ff&icon_color=ec4899&ring_color=7c3aed" alt="GitHub statistics"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucienvoid&layout=donut&hide_border=true&bg_color=080812&title_color=00f5ff&text_color=e9d5ff" alt="Most used languages"/>
+<sub>Not a finished product. Not supposed to be.</sub>
 
 <br/>
 
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=lucienvoid&bg_color=080812&color=e9d5ff&line=7c3aed&point=00f5ff&area=true&hide_border=true&custom_title=SIGNAL%20ACTIVITY" alt="GitHub activity graph"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=lucienvoid&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=6" alt="GitHub profile trophies"/>
-
-</div>
-
----
-
-## 05 // OFFLINE CHARACTER
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/PLAYLIST-METAL%20%2F%20ALT%20%2F%20CHAOS-111827?style=for-the-badge&logo=spotify&logoColor=00ff9c&labelColor=080812&color=7c3aed"/>
-<img src="https://img.shields.io/badge/REALITY-CYBERPUNK-111827?style=for-the-badge&logo=ghost&logoColor=ec4899&labelColor=080812&color=ec4899"/>
-<img src="https://img.shields.io/badge/DEFAULT_MODE-CURIOSITY-111827?style=for-the-badge&logo=probot&logoColor=00f5ff&labelColor=080812&color=06b6d4"/>
-
-<br/><br/>
-
-*Somewhere between a terminal window, a distorted guitar and an idea that probably needs more RAM.*
-
-### END OF TRANSMISSION // NOT THE END OF THE STORY
-
-<sub>LUCIENVOID © · Stay curious. Ship strange things.</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,35:7c3aed,70:db2777,100:050510&height=140&section=footer&animation=twinkling" width="100%" alt="Neon gradient footer"/>
+**BUILD. BREAK. REFINE.**
 
 </div>
